@@ -1,4 +1,4 @@
-# All in One for YouTube (v1.0.1)
+# All in One for YouTube (v1.0.2)
 
 A lightweight Chrome / Microsoft Edge (Manifest V3) extension adding all-in-one enhancements to YouTube:
 
@@ -12,8 +12,8 @@ A lightweight Chrome / Microsoft Edge (Manifest V3) extension adding all-in-one 
 
 ## Download & Install (Google Chrome / Microsoft Edge)
 
-1. Download **`extension-release-v1.0.zip`** from the **[Latest Release](../../releases/latest)** page.
-2. Right-click **`extension-release-v1.0.zip`** and select **Extract All...** to unzip it into a folder *(you should see `manifest.json` directly inside that folder)*.
+1. Download **`extension-release-v1.0.2.zip`** from the **[Latest Release](../../releases/latest)** page.
+2. Right-click **`extension-release-v1.0.2.zip`** and select **Extract All...** to unzip it into a folder *(you should see `manifest.json` directly inside that folder)*.
 3. Open your browser's Extensions page:
    - **Chrome:** paste `chrome://extensions` in the address bar and press **Enter**
    - **Edge:** paste `edge://extensions` in the address bar and press **Enter**
